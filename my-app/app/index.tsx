@@ -225,7 +225,7 @@ export default function Index() {
 
         {mode === "Estoque" && (
           <TextInput
-            placeholder="Quantity"
+            placeholder="Quantidade"
             placeholderTextColor="#a3a3a3"
             className="w-full border border-white rounded-md text-white px-4 py-3 text-center"
             value={quantity}
